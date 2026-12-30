@@ -2,7 +2,6 @@
 title: Security architecture at stellarbridge
 ---
 
-
 This page provides a practical overview of how stellarbridge is built and how it protects your data in production. It is written for administrators and compliance/security teams. It focuses on what we do today, so you can map our controls into your own documentation and reviews.
 
 ***

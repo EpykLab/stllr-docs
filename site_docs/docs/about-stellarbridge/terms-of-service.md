@@ -2,6 +2,9 @@
 title: Terms of Service
 type: docs
 ---
+
+<!--TODO: This should pull from an authoritative location at build time, or dynamically at load time-->
+
 **Last Updated:** January 14, 2026
 
 These Terms of Service (“**Terms**”) govern access to and use of the Stellarbridge services (the “**Service**”) operated by **epyklab, LLC**, doing business as **Stellarbridge** (“**Stellarbridge**,” “**we**,” “**us**,” or “**our**”).

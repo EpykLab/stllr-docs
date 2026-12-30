@@ -2,7 +2,7 @@
 title: About stellarbridge
 ---
 
-stellarbridge was built for the reality that regulated organizations
+Stellarbridge was built for the reality that regulated organizations
 face today: sensitive data moving across organizational boundaries
 under the weight of compliance requirements, audit obligations, and
 real liability. The platform is purpose-built for that environment —
@@ -11,7 +11,7 @@ deployment flexibility for demanding security programs.
 
 We serve teams in defense, healthcare, government, and critical
 infrastructure, where the cost of getting data governance wrong is
-measured in fines, lost contracts, and damaged trust. stellarbridge
+measured in fines, lost contracts, and damaged trust. Stellarbridge
 gives compliance and security teams visibility and control over how
 data moves, so they can meet their obligations and prove it.
 
@@ -29,7 +29,7 @@ You may see **stllr** used as internal shorthand for stellarbridge.
 
 ## What is stellarbridge? { #what-is-stellarbridge }
 
-stellarbridge is a governance and transfer platform for sensitive data.
+Stellarbridge is a governance and transfer platform for sensitive data.
 It lets users and organizations move files across boundaries — between
 teams, partners, and locations — with policy enforcement, audit trails,
 and the deployment options (cloud or self-hosted) that regulated
@@ -37,7 +37,7 @@ environments require.
 
 We are building toward a control plane for how data moves as more of
 that movement is initiated by AI systems and automated workflows.
-stellarbridge is focused on giving compliance and security teams the
+Stellarbridge is focused on giving compliance and security teams the
 same visibility and control over machine-driven data flows that they
 expect over human-driven ones — the proof layer that governance didn’t
 break when the agents showed up.

@@ -48,8 +48,11 @@ Choose one voice for the script:
 - Do not use marketing superlatives, fear-based framing, rhetorical questions,
   emojis, or vague claims such as “secure” without a mechanism.
 - Prefer Stellarbridge vocabulary such as explicit, enforced, observable, and
-  policy-backed. Describe Stellarbridge as governing data flows, not merely
-  storing or moving files.
+  policy-backed.
+- Prefer concrete user language over architectural shorthand. Describe the
+  actual object and action: a file is uploaded, a project is shared with a
+  partner, or an approval is requested. Reserve “data flow” for an exact
+  interface label or technical content where the term is defined and useful.
 - Ensure the narration remains understandable without relying only on visual
   cues such as color or pointer position.
 

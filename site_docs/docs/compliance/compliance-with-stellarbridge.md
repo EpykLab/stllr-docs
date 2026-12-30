@@ -2,7 +2,7 @@
 title: Compliance with stellarbridge
 ---
 
-stellarbridge is designed to minimize the compliance work required to
+Stellarbridge is designed to minimize the compliance work required to
 operate securely and meet common regulatory and assurance requirements.
 
 This page summarizes key information you may need as you update your

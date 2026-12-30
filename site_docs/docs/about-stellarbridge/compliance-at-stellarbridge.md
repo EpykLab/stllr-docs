@@ -4,9 +4,14 @@ title: Compliance at stellarbridge
 
 This page provides a practical overview of how stellarbridge is built and how it protects your data in production. It is written for administrators and compliance/security teams. It focuses on what we do today, so you can map our controls into your own documentation and reviews.
 
+You can request access to our audit reports and submit security and compliance questionares 
+at [our trust center](https://trust.stellarbridge.app)
+
 ***
 
 ### Technology stack (what we build with) { #technology-stack-what-we-build-with }
+
+<!--TODO: this list will either need to be expanded on or removed-->
 
 * Backend: Go (Golang) exclusively for the server and APIs.
 * Frontend: Svelte for the web client.
@@ -19,10 +24,9 @@ This page provides a practical overview of how stellarbridge is built and how it
 
 Why it matters: A single, strongly typed backend (Go) and a lean frontend reduce runtime complexity and the attack surface.&#x20;
 
-
-
 _Golang code API sbom_
 
+<!--this will need to link right to where the sbom is...it currently does not-->
 {% file src="../.gitbook/assets/stllr-app-sbom.json" %}
 
 ***
@@ -48,7 +52,7 @@ Result: By shipping a single static binary in a minimal, read-only container wit
 
 ### Runtime: Kubernetes (how we run it securely) { #runtime-kubernetes-how-we-run-it-securely }
 
-stellarbridge is designed to run on Kubernetes (can run in other runtimes). Our controls include controls:
+Stellarbridge is designed to run on Kubernetes (can run in other runtimes). Our controls include controls:
 
 * TLS at the edge
   * Managed deployments terminate TLS at the ingress.&#x20;
@@ -87,7 +91,7 @@ For more details, see [Security at stellarbridge](/docs/about-stellarbridge/secu
 
 ### Data flow: uploads and streaming (how files move) { #data-flow-uploads-and-streaming-how-files-move }
 
-stellarbridge supports two primary ways to move files: uploads and streaming. Both are designed to minimize the handling of your content by stellarbridge services.
+Stellarbridge supports two primary ways to move files: uploads and streaming. Both are designed to minimize the handling of your content by stellarbridge services.
 
 * Uploads (browser to destination)
   * Designed for simple, governed intake. Data travels over encrypted connections.
